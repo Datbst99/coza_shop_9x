@@ -1,0 +1,67 @@
+.flat-caption p{
+    font-size: 18px !important;
+}
+
+.start-container .fa-star, .start-container .fa-star-half-alt{
+    color: #F5A623 !important;
+}
+.start-container .none {
+    color: #b1b1b1 !important;
+}
+.button_group {
+    padding-bottom:  10px;
+}
+
+.sequence-canvas li {
+    display: block !important;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-position:  80% center;
+    background-size: 50% auto;
+}
+
+.sequence-canvas {
+    white-space: nowrap;
+}
+
+.sequence-canvas li {
+    white-space: normal;
+}
+.sequence-caption,  .sequence-caption > p {
+    color: #0a0e14;
+}
+
+.sequence-caption {
+    width: 40%;
+    position: absolute;
+    top: 30%;
+    left: 20%;
+}
+.sequence-caption > h1 {
+    font-weight: 700;
+}
+.sequence-caption > p {
+    margin-top: 40px;
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.hot-products {
+    padding: 30px 0 0 0!important;
+}
+
+.equal-row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.equal-row > [class*="col-"] {
+    display: flex;
+    flex-direction: column;
+}
+
+@media (max-width: 768px) {
+    .hom-slider {
+        display: none !important;
+    }
+}
